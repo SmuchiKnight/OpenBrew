@@ -1,0 +1,29 @@
+OpenBrew (working name)
+
+Open-source operations software for independent coffee shops and small food businesses.
+
+Status: design phase. There is no application code yet.
+
+What ships first
+
+v0.1 answers one question: what does each drink cost, and what margin does it leave? It covers ingredients, supplier prices, recipes and a tax-aware margin report. Stock, waste and sales analysis follow in that order.
+
+Documentation
+
+•	Architecture
+•	Data model
+•	Roadmap
+•	Decision records
+
+Layout
+
+apps/api             HTTP API, auth, modules
+apps/web             React app
+packages/domain      Pure business rules: money, units, costing
+packages/db          Schema, migrations, row-level security
+packages/contracts   Schemas shared by API and web
+
+Before publishing
+
+•	Name: other software projects already use "OpenBrew".
+•	License: not chosen yet (see ADR 0005). Without a LICENSE file this is not open source.
